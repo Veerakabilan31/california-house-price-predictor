@@ -17,7 +17,8 @@ Predicts median house value from census data using scikit-learn.
 - Median income is the strongest predictor (importance 0.52)
 - Location (latitude + longitude) is combined ~0.18
 - Random Forest cut the error by about a third
-- ![Feature Importance](feature_importance.png)
+## Feature importance
+![Feature Importance](feature_importance.png)
 
 ## Limitations
 - No hyperparameter tuning yet
